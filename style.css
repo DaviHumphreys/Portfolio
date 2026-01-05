@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+
+
+body{
+    margin-inline-end: 2%;
+    margin-inline-start: 2%;
+    padding: 0;
+    background-color: #010513;
+    color: #f0f0f0;
+}
+
+img{
+    max-inline-size: 100%;
+    align-self: center;
+    border-radius: 10px;
+}
+
+
+.hor{
+
+    display: flex;
+    justify-content: space-between;
+    padding: 2rem;
+    max-width: 100%;
+    max-height: 100%;
+}
+
+.perfil{
+    background-color: #333377;
+    border-radius: 1%;
+    margin-top: 5rem;
+    margin-inline-end: 8%;
+    text-align: center;
+    margin-inline-start: 8%;
+
+}
+
+.aboutme{
+    font-family: 'Unbounded', cursive;
+    font-size: 1.1rem;
+    line-height: 1.4rem;
+    margin-top: 150px;
+    text-align: center;
+    box-sizing: border-box; 
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 150px;
+}
+
+.aboutme div{
+    border: 3px solid #f0f0f0;
+    border-radius: 10px;
+    padding: 10px;
+    margin-inline-start: 25%;
+    margin-inline-end: 25%;
+    justify-items: center;
+}
+
+.aboutme p{
+    margin: 3px;
+    text-align: justify;
+}
